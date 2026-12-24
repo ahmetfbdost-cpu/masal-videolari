@@ -1,9 +1,9 @@
 {
-  "zaman": "2026-12-24T00:20",
+  "zaman": "2026-12-25T00:18",
   "sonuc": "success",
   "tetik": "schedule",
   "islem": "gerekirse-yedek",
-  "calisma": "https://github.com/ahmetfbdost-cpu/masal-videolari/actions/runs/51440689397",
+  "calisma": "https://github.com/ahmetfbdost-cpu/masal-videolari/actions/runs/51668681832",
   "uretilenler": [],
   "gunluk_sonu": [
     "GEMINI_API_KEY tanımlı değil; yedek yazar atlandı (GitHub → Settings → Secrets → Actions).",
